@@ -109,3 +109,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 94 | **Fibonacci Series Generator Function** | Modular `void` function printing `n` Fibonacci terms using iterative state shifting (`a`, `b`, `c`) with `number <= 0` input validation | [`fibonacci_function.c`](./fibonacci_function.c) |
 | 95 | **Employee Working Hours Tracker** | Nested `for` loops accumulating daily hours per employee with `total_hour = 0` reset and `>= 40` hours target check | [`employee_hours.c`](./employee_hours.c) |
 | 96 | **Binary 0/1 Array Counter** | Modular `void` function reading `0` and `1` values into an array and counting occurrences with `number <= 0` guard in `main` | [`count_binary_elements.c`](./count_binary_elements.c) |
+| 97 | **Palindrome Number Checker Function** | Modular `int` function reversing digits via `reverse = reverse * 10 + digit` on a copy of input with `number <= 0` guard | [`palindrome_function.c`](./palindrome_function.c) |
