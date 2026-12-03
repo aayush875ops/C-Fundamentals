@@ -46,7 +46,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 
 | S.No | Topic / Logic | Key Concept / Formula | Source Code |
 | :---: | :--- | :--- | :--- |
-| 49 | **Leap Year Check** | Conditions: `((year % 4 == 0 && year % 100 != 0) \|\| (year % 400 == 0))` | [`leap_year.c`](./leap_year.c) |
+| 23 | **Sum of Array** | Dynamic length `sizeof(arr)/sizeof(arr[0])` | [`array_sum.c`](./array_sum.c) |
 | 24 | **Maximum Element** | Single-pass comparison (`arr[i] > max`) | [`array_max.c`](./array_max.c) |
 | 25 | **Minimum Element** | Single-pass comparison (`arr[i] < min`) | [`array_min.c`](./array_min.c) |
 | 26 | **Find Maximum & Minimum in Array** | Finds the largest and smallest elements in an array using single-pass linear traversal and array bounds validation | [`array_min_max.c`](./array_min_max.c) |
@@ -86,7 +86,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | S.No | Topic / Logic | Key Concept / Formula | Source Code |
 | :---: | :--- | :--- | :--- |
 | 48 | **Even or Odd Check** | Check divisibility using `number % 2 == 0` | [`even_odd.c`](./even_odd.c) |
-| 49 | **Leap Year Check** | Conditions: `((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))` | [`leap_year.c`](./leap_year.c) |
+| 49 | **Leap Year Check** | Conditions: <code>((year % 4 == 0 && year % 100 != 0) &#124;&#124; (year % 400 == 0))</code> | [`leap_year.c`](./leap_year.c) |
 | 50 | **Largest of Three Numbers** | Conditional checks using `a >= b && a >= c` | [`largest_three.c`](./largest_three.c) |
 | 51 | **Smallest of Three Numbers** | Finds the smallest among three integers using logical AND operators with equality handling and negative guard clause | [`smallest_of_three.c`](./smallest_of_three.c) |
 | 52 | **Simple Calculator** | Basic arithmetic operations using `if-else` ladder, explicit `(float)` typecasting, and division-by-zero check | [`simple_calculator.c`](./simple_calculator.c) |
