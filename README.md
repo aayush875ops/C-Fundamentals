@@ -46,7 +46,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 
 | S.No | Topic / Logic | Key Concept / Formula | Source Code |
 | :---: | :--- | :--- | :--- |
-| 23 | **Sum of Array** | Dynamic length `sizeof(arr)/sizeof(arr[0])` | [`array_sum.c`](./array_sum.c) |
+| 49 | **Leap Year Check** | Conditions: `((year % 4 == 0 && year % 100 != 0) \|\| (year % 400 == 0))` | [`leap_year.c`](./leap_year.c) |
 | 24 | **Maximum Element** | Single-pass comparison (`arr[i] > max`) | [`array_max.c`](./array_max.c) |
 | 25 | **Minimum Element** | Single-pass comparison (`arr[i] < min`) | [`array_min.c`](./array_min.c) |
 | 26 | **Find Maximum & Minimum in Array** | Finds the largest and smallest elements in an array using single-pass linear traversal and array bounds validation | [`array_min_max.c`](./array_min_max.c) |
