@@ -9,7 +9,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔁 Loops & Digit Manipulation](#-loops--digit-manipulation) (33–47)
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
-- [🧩 Functions](#-functions) (85–97)
+- [🧩 Functions](#-functions) (85–98)
 
 ---
 
@@ -149,3 +149,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 95 | **Employee Working Hours Function** | Modular `void` function computing per-employee total hours via nested loops, resetting `total_hours`, and checking the `>= 40` target | [`employee_total_hours_function.c`](./employee_total_hours_function.c) |
 | 96 | **Binary 0/1 Array Counter** | Modular `void` function reading `0` and `1` values into an array and counting occurrences with `number <= 0` guard in `main` | [`count_binary_elements.c`](./count_binary_elements.c) |
 | 97 | **Palindrome Number Checker Function** | Modular `int` function reversing digits via `reverse = reverse * 10 + digit` on a copy of input with `number <= 0` guard | [`palindrome_function.c`](./palindrome_function.c) |
+| 98 | **Book Price Search & Min/Max Function** | Modular `void` function performing linear search with `break` and single-pass `max`/`min` tracking on an array with `number <= 0` guard in `main` | [`book_price_function.c`](./book_price_function.c) |
