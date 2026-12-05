@@ -9,7 +9,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔁 Loops & Digit Manipulation](#-loops--digit-manipulation) (33–47)
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
-- [🧩 Functions](#-functions) (85–98)
+- [🧩 Functions](#-functions) (85–99)
 
 ---
 
@@ -150,3 +150,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 96 | **Binary 0/1 Array Counter** | Modular `void` function reading `0` and `1` values into an array and counting occurrences with `number <= 0` guard in `main` | [`count_binary_elements.c`](./count_binary_elements.c) |
 | 97 | **Palindrome Number Checker Function** | Modular `int` function reversing digits via `reverse = reverse * 10 + digit` on a copy of input with `number <= 0` guard | [`palindrome_function.c`](./palindrome_function.c) |
 | 98 | **Book Price Search & Min/Max Function** | Modular `void` function performing linear search with `break` and single-pass `max`/`min` tracking on an array with `number <= 0` guard in `main` | [`book_price_function.c`](./book_price_function.c) |
+| 99 | **Largest Digit & Frequency Function** | Modular `void` function extracting digits via `% 10` and `/ 10` to track the largest digit and its repeat count using `if / else if` with `number <= 0` guard in `main` | [`largest_digit_function.c`](./largest_digit_function.c) |
