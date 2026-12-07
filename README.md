@@ -9,7 +9,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔁 Loops & Digit Manipulation](#-loops--digit-manipulation) (33–47)
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
-- [🧩 Functions](#-functions) (85–100)
+- [🧩 Functions](#-functions) (85–101)
 
 ---
 
@@ -152,3 +152,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 98 | **Book Price Search & Min/Max Function** | Modular `void` function performing linear search with `break` and single-pass `max`/`min` tracking on an array with `number <= 0` guard in `main` | [`book_price_function.c`](./book_price_function.c) |
 | 99 | **Largest Digit & Frequency Function** | Modular `void` function extracting digits via `% 10` and `/ 10` to track the largest digit and its repeat count using `if / else if` with `number <= 0` guard in `main` | [`largest_digit_function.c`](./largest_digit_function.c) |
 | 100 | **Row-Wise Binary Counter Function** | Modular `void` function counting `0`s and `1`s per row and overall via nested loops with invalid dimension guard in `main` and binary (`0`/`1`) input validation | [`row_binary_counter_function.c`](./row_binary_counter_function.c) |
+| 101 | **Largest & Second Largest Function** | Modular `void` function finding the largest and distinct second largest array elements with indices in a single pass, handling duplicates and `INT_MIN` edge cases via index flags with `number <= 0` guard in `main` | [`second_largest_function.c`](./second_largest_function.c) |
