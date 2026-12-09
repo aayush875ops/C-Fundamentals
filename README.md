@@ -10,7 +10,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
-- [🧮 2D Arrays](#-2d-arrays) (102)
+- [🧮 2D Arrays](#-2d-arrays) (102-103)
 
 ---
 
@@ -159,3 +159,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | S.No | Program Name | Description | Source Code |
 | :---: | :--- | :--- | :--- |
 | 102 | **2D Array Input & Display Function** | Modular `void` function reading and printing a row-major `row x col` matrix via nested `for` loops with invalid dimension guard in `main` | [`array_2d_function.c`](./array_2d_function.c) |
+| 103 | **2D Array Sum Function** | Modular `int` function (`sum`) reading, displaying, and returning the total sum of a `row x col` 2D array via nested `for` loops with invalid dimension guard in `main` | [`array_2d_sum_function.c`](./array_2d_sum_function.c) |
