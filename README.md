@@ -10,7 +10,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
-- [🧮 2D Arrays](#-2d-arrays) (102-107)
+- [🧮 2D Arrays](#-2d-arrays) (102-108)
 
 ---
 
@@ -164,3 +164,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 105 | **2D Array Column-Wise Sum Function** | Modular `void` function (`column_sum`) calculating and printing the sum of each column in a `row x col` matrix via column-major nested `for` loops with per-column sum reset and invalid dimension guard in `main` | [`col_sum_2d_function.c`](./col_sum_2d_function.c) |
 | 106 | **2D Array Maximum Element Function** | Modular `void` function (`max_2Darray`) finding the maximum element and its `[row][col]` index in a `row x col` matrix initialized from `arr[0][0]` with invalid dimension guard in `main` | [`max_2d_array_function.c`](./max_2d_array_function.c) |
 | 107 | **2D Matrix Addition Function** | Modular `void` function (`sum_2matrix`) reading two `row x col` matrices, computing their element-wise sum into a third matrix, and displaying the result with invalid dimension guard in `main` | [`matrix_addition_2d_function.c`](./matrix_addition_2d_function.c) |
+| 108 | **2D Array Minimum Element Function** | Modular `void` function (`min_2Darray`) finding the minimum element and its `[row][col]` index in a `row x col` matrix initialized from `arr[0][0]` with invalid dimension guard in `main` | [`min_2d_array_function.c`](./min_2d_array_function.c) |
