@@ -10,7 +10,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
-- [🧮 2D Arrays](#-2d-arrays) (102-109)
+- [🧮 2D Arrays](#-2d-arrays) (102-110)
 
 ---
 
@@ -166,3 +166,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 107 | **2D Matrix Addition Function** | Modular `void` function (`sum_2matrix`) reading two `row x col` matrices, computing their element-wise sum into a third matrix, and displaying the result with invalid dimension guard in `main` | [`matrix_addition_2d_function.c`](./matrix_addition_2d_function.c) |
 | 108 | **2D Array Minimum Element Function** | Modular `void` function (`min_2Darray`) finding the minimum element and its `[row][col]` index in a `row x col` matrix initialized from `arr[0][0]` with invalid dimension guard in `main` | [`min_2d_array_function.c`](./min_2d_array_function.c) |
 | 109 | **2D Array Even & Odd Counter Function** | Modular `void` function (`even_odd2Darray`) counting total even and odd elements in a `row x col` matrix via modulo check with invalid dimension guard in `main` | [`even_odd_2d_array_function.c`](./even_odd_2d_array_function.c) |
+| 110 | **2D Array Row-Wise Maximum Function** | Modular `void` function (`large_inRow`) finding and printing the maximum element of each row in a `row x col` matrix using `INT_MIN` per-row reset with invalid dimension guard in `main` | [`row_max_2d_function.c`](./row_max_2d_function.c) |
