@@ -10,7 +10,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
-- [🧮 2D Arrays](#-2d-arrays) (102-110)
+- [🧮 2D Arrays](#-2d-arrays) (102-111)
 
 ---
 
@@ -154,6 +154,9 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 99 | **Largest Digit & Frequency Function** | Modular `void` function extracting digits via `% 10` and `/ 10` to track the largest digit and its repeat count using `if / else if` with `number <= 0` guard in `main` | [`largest_digit_function.c`](./largest_digit_function.c) |
 | 100 | **Row-Wise Binary Counter Function** | Modular `void` function counting `0`s and `1`s per row and overall via nested loops with invalid dimension guard in `main` and binary (`0`/`1`) input validation | [`row_binary_counter_function.c`](./row_binary_counter_function.c) |
 | 101 | **Largest & Second Largest Function** | Modular `void` function finding the largest and distinct second largest array elements with indices in a single pass, handling duplicates and `INT_MIN` edge cases via index flags with `number <= 0` guard in `main` | [`second_largest_function.c`](./second_largest_function.c) |
+ 
+---
+
 ## 🧮 2D Arrays
 
 | S.No | Program Name | Description | Source Code |
@@ -167,3 +170,12 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 108 | **2D Array Minimum Element Function** | Modular `void` function (`min_2Darray`) finding the minimum element and its `[row][col]` index in a `row x col` matrix initialized from `arr[0][0]` with invalid dimension guard in `main` | [`min_2d_array_function.c`](./min_2d_array_function.c) |
 | 109 | **2D Array Even & Odd Counter Function** | Modular `void` function (`even_odd2Darray`) counting total even and odd elements in a `row x col` matrix via modulo check with invalid dimension guard in `main` | [`even_odd_2d_array_function.c`](./even_odd_2d_array_function.c) |
 | 110 | **2D Array Row-Wise Maximum Function** | Modular `void` function (`large_inRow`) finding and printing the maximum element of each row in a `row x col` matrix using `INT_MIN` per-row reset with invalid dimension guard in `main` | [`row_max_2d_function.c`](./row_max_2d_function.c) |
+| 111 | **2D Array Column-Wise Minimum Function** | Modular `void` function (`min_columnWise`) finding and printing the minimum element of each column in a `row x col` matrix via column-major traversal (`arr[j][i]`) and `INT_MAX` per-column reset with invalid dimension guard in `main` | [`col_min_2d_function.c`](./col_min_2d_function.c) |
+
+---
+
+## 🔤 Strings
+
+| S.No | Program Name | Description | Code |
+| :---: | :--- | :--- | :---: |
+| 112 | **String Character Counter** | Reads a string via `fgets()` and counts vowels, consonants, digits, spaces, and special characters using a `while` loop stopping at `'\0'` and `'\n'` | [`string_char_counter.c`](./string_char_counter.c) |
