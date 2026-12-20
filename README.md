@@ -11,7 +11,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
 - [🧮 2D Arrays](#-2d-arrays) (102-113) 
-- [🔤 Strings](#-strings) (114-115)
+- [🔤 Strings](#-strings) (114-116)
 
 ---
 
@@ -183,3 +183,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | :---: | :--- | :--- | :---: |
 | 114 | **String Character Counter** | Reads a string via `fgets()` and counts vowels, consonants, digits, spaces, and special characters using a `while` loop stopping at `'\0'` and `'\n'` | [`string_char_counter.c`](./string_char_counter.c) |
 | 115 | **String Uppercase to Lowercase Converter** | Reads a string via `fgets()`, converts uppercase letters (`A–Z`) to lowercase using ASCII offset (`+ 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_lowercase.c`](./string_to_lowercase.c) |
+| 116 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
