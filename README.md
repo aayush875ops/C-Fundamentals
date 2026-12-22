@@ -10,8 +10,8 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
-- [🧮 2D Arrays](#-2d-arrays) (102-113) 
-- [🔤 Strings](#-strings) (114-117)
+- [🧮 2D Arrays](#-2d-arrays) (102-114) 
+- [🔤 Strings](#-strings) (115-118)
 
 ---
 
@@ -174,6 +174,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 111 | **2D Array Column-Wise Minimum Function** | Modular `void` function (`min_columnWise`) finding and printing the minimum element of each column in a `row x col` matrix via column-major traversal (`arr[j][i]`) and `INT_MAX` per-column reset with invalid dimension guard in `main` | [`col_min_2d_function.c`](./col_min_2d_function.c) |
 | 112 | **2D Array Positive, Negative & Zero Counter Function** | Modular `void` function (`count_positive_negative`) counting positive, negative, and zero elements in a `row x col` matrix with invalid dimension guard in `main` | [`pos_neg_zero_2d_function.c`](./pos_neg_zero_2d_function.c) |
 | 113 | **2D Array Maximum Row Sum Function** | Modular `void` function (`max_row_sum`) calculating each row's sum in a `row x col` matrix and tracking the 1-based row with the highest total using `INT_MIN` with invalid dimension guard in `main` | [`max_row_sum_2d_function.c`](./max_row_sum_2d_function.c) |
+| 114 | **2D Matrix Transpose** | Reads a `row x col` matrix with an invalid dimension guard and prints its transpose directly using column-major traversal (`arr[j][i]`) | [`matrix_transpose_2d.c`](./matrix_transpose_2d.c) |
 
 ---
 
@@ -181,7 +182,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 
 | S.No | Program Name | Description | Code |
 | :---: | :--- | :--- | :---: |
-| 114 | **String Character Counter** | Reads a string via `fgets()` and counts vowels, consonants, digits, spaces, and special characters using a `while` loop stopping at `'\0'` and `'\n'` | [`string_char_counter.c`](./string_char_counter.c) |
-| 115 | **String Uppercase to Lowercase Converter** | Reads a string via `fgets()`, converts uppercase letters (`A–Z`) to lowercase using ASCII offset (`+ 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_lowercase.c`](./string_to_lowercase.c) |
-| 116 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
-| 117 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
+| 115 | **String Character Counter** | Reads a string via `fgets()` and counts vowels, consonants, digits, spaces, and special characters using a `while` loop stopping at `'\0'` and `'\n'` | [`string_char_counter.c`](./string_char_counter.c) |
+| 116 | **String Uppercase to Lowercase Converter** | Reads a string via `fgets()`, converts uppercase letters (`A–Z`) to lowercase using ASCII offset (`+ 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_lowercase.c`](./string_to_lowercase.c) |
+| 117 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
+| 118 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
