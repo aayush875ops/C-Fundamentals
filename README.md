@@ -11,7 +11,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
 - [🧮 2D Arrays](#-2d-arrays) (102-114) 
-- [🔤 Strings](#-strings) (115-118)
+- [🔤 Strings](#-strings) (115-119)
 
 ---
 
@@ -186,3 +186,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 116 | **String Uppercase to Lowercase Converter** | Reads a string via `fgets()`, converts uppercase letters (`A–Z`) to lowercase using ASCII offset (`+ 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_lowercase.c`](./string_to_lowercase.c) |
 | 117 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
 | 118 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
+| 119 | **String Character Frequency Counter** | Reads a string via `fgets()`, counts each character's occurrences using nested loops, skips `'\n'`, and marks visited duplicates with `'*'` to avoid repeat output | [`string_char_frequency.c`](./string_char_frequency.c) |
