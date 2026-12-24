@@ -10,8 +10,8 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔀 If-Else, Switch & Nested Conditionals](#-if-else-switch--nested-conditionals) (48–69)
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
-- [🧮 2D Arrays](#-2d-arrays) (102-114) 
-- [🔤 Strings](#-strings) (115-119)
+- [🧮 2D Arrays](#-2d-arrays) (102-115) 
+- [🔤 Strings](#-strings) (116-120)
 
 ---
 
@@ -175,6 +175,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 112 | **2D Array Positive, Negative & Zero Counter Function** | Modular `void` function (`count_positive_negative`) counting positive, negative, and zero elements in a `row x col` matrix with invalid dimension guard in `main` | [`pos_neg_zero_2d_function.c`](./pos_neg_zero_2d_function.c) |
 | 113 | **2D Array Maximum Row Sum Function** | Modular `void` function (`max_row_sum`) calculating each row's sum in a `row x col` matrix and tracking the 1-based row with the highest total using `INT_MIN` with invalid dimension guard in `main` | [`max_row_sum_2d_function.c`](./max_row_sum_2d_function.c) |
 | 114 | **2D Matrix Transpose** | Reads a `row x col` matrix with an invalid dimension guard and prints its transpose directly using column-major traversal (`arr[j][i]`) | [`matrix_transpose_2d.c`](./matrix_transpose_2d.c) |
+| 115 | **2D Square Matrix Multiplication** | Reads two `row x col` square matrices with a positive and equal-dimension guard, multiplies them using triple nested loops (`first[i][k] * second[k][j]`), and prints the resultant matrix | [`square_matrix_multiplication_2d.c`](./square_matrix_multiplication_2d.c) |
 
 ---
 
@@ -182,8 +183,8 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 
 | S.No | Program Name | Description | Code |
 | :---: | :--- | :--- | :---: |
-| 115 | **String Character Counter** | Reads a string via `fgets()` and counts vowels, consonants, digits, spaces, and special characters using a `while` loop stopping at `'\0'` and `'\n'` | [`string_char_counter.c`](./string_char_counter.c) |
-| 116 | **String Uppercase to Lowercase Converter** | Reads a string via `fgets()`, converts uppercase letters (`A–Z`) to lowercase using ASCII offset (`+ 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_lowercase.c`](./string_to_lowercase.c) |
-| 117 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
-| 118 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
-| 119 | **String Character Frequency Counter** | Reads a string via `fgets()`, counts each character's occurrences using nested loops, skips `'\n'`, and marks visited duplicates with `'*'` to avoid repeat output | [`string_char_frequency.c`](./string_char_frequency.c) |
+| 116 | **String Character Counter** | Reads a string via `fgets()` and counts vowels, consonants, digits, spaces, and special characters using a `while` loop stopping at `'\0'` and `'\n'` | [`string_char_counter.c`](./string_char_counter.c) |
+| 117 | **String Uppercase to Lowercase Converter** | Reads a string via `fgets()`, converts uppercase letters (`A–Z`) to lowercase using ASCII offset (`+ 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_lowercase.c`](./string_to_lowercase.c) |
+| 118 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
+| 119 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
+| 120 | **String Character Frequency Counter** | Reads a string via `fgets()`, counts each character's occurrences using nested loops, skips `'\n'`, and marks visited duplicates with `'*'` to avoid repeat output | [`string_char_frequency.c`](./string_char_frequency.c) |
