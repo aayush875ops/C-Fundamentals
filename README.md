@@ -11,7 +11,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
 - [🧮 2D Arrays](#-2d-arrays) (102-115) 
-- [🔤 Strings](#-strings) (116-120)
+- [🔤 Strings](#-strings) (116-121)
 
 ---
 
@@ -188,3 +188,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 118 | **String Lowercase to Uppercase Converter** | Reads a string via `fgets()`, converts lowercase letters (`a–z`) to uppercase using ASCII offset (`- 32`), strips the trailing `'\n'`, and counts total conversions | [`string_to_uppercase.c`](./string_to_uppercase.c) |
 | 119 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
 | 120 | **String Character Frequency Counter** | Reads a string via `fgets()`, counts each character's occurrences using nested loops, skips `'\n'`, and marks visited duplicates with `'*'` to avoid repeat output | [`string_char_frequency.c`](./string_char_frequency.c) |
+| 121 | **In-Place String Reversal** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and reverses the string in place using two-pointer (`left`/`right`) character swapping | [`string_reverse.c`](./string_reverse.c) |
