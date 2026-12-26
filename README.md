@@ -11,7 +11,7 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 - [🔄 Sentinel-Controlled Loops](#-sentinel-controlled-loops) (70–84)
 - [🧩 Functions](#-functions) (85–101)
 - [🧮 2D Arrays](#-2d-arrays) (102-115) 
-- [🔤 Strings](#-strings) (116-121)
+- [🔤 Strings](#-strings) (116-122)
 
 ---
 
@@ -189,3 +189,4 @@ Core C programming fundamentals, modular logic building, array manipulations, an
 | 119 | **String Palindrome Checker** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and verifies palindromes using a two-pointer (`left`/`right`) `while` loop with early `break` | [`string_palindrome.c`](./string_palindrome.c) |
 | 120 | **String Character Frequency Counter** | Reads a string via `fgets()`, counts each character's occurrences using nested loops, skips `'\n'`, and marks visited duplicates with `'*'` to avoid repeat output | [`string_char_frequency.c`](./string_char_frequency.c) |
 | 121 | **In-Place String Reversal** | Reads a string via `fgets()`, calculates length manually while stripping the trailing `'\n'`, and reverses the string in place using two-pointer (`left`/`right`) character swapping | [`string_reverse.c`](./string_reverse.c) |
+| 122 | **String Character Search & Occurrence Counter** | Reads a string via `fgets()` and a target character via `scanf(" %c")`, scans the string using a `0`/`1` flag and counter to report whether the character exists and how many times it occurs | [`string_char_search.c`](./string_char_search.c) |
